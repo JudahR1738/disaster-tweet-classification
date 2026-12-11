@@ -8,3 +8,5 @@ Evaluates four model families on the Kaggle *Natural Language Processing with Di
 
 ## Setup
 Install dependencies from `requirements.txt` into your active Python/Conda environment, place `train.csv` and `test.csv` in `data/`, and open `notebooks/run_all_experiments.ipynb` in VS Code.
+
+> **Research Report:** [Read the Full Research Report (PDF)](./Report_Research.pdf)
